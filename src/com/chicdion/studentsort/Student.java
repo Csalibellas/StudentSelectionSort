@@ -1,5 +1,6 @@
 package com.chicdion.studentsort;
 
+// IMPROVEMENT: I Created a dedicated Student class for better organization.
 public class Student {
     private int rollno;
     private String name;
@@ -25,6 +26,6 @@ public class Student {
 
     @Override
     public String toString() {
-        return "Student{rollno=" + rollno + ", name='" + name + "', address='" + address + "'}";
+        return "Roll No: " + rollno + ", Name: " + name + ", Address: " + address;
     }
 }
